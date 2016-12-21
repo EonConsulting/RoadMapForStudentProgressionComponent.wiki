@@ -1,0 +1,4 @@
+The Roadmap for Student Progression uses modern browser technologies to render high-quality data visualizations. All graphics are rendered on the client using scalable vector graphics with a fall back to canvas and vector mark-up language.
+In this wiki, you can learn how to register and configure the Road Map, which displays data as sectors from a circle. The Road Map is a chart variation with ability to display single series of data in a two-dimensional circle. It is useful for displaying data as parts of a whole.
+To instantiate the Road Map, you need to specify an empty div with an id on the page, select this div with a jQuery selector and invoke the kendoChart() function. As a result, the chart is registered as a standard jQuery plugin.
+The Road Map can fetch data for its series from either local or remote data source. It can also use the UI Data Source as a mediator for processing data.
